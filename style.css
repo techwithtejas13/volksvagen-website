@@ -1,0 +1,272 @@
+*
+{
+    margin: 0;
+    padding: 0;
+box-sizing: border-box;
+font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.container{
+width: 80%;
+min-height: 500px;
+margin: 0 auto;
+}
+.header{
+width: 100%;
+height: 60px;
+background-color: rgb(155, 22, 22);
+}
+.header h1{
+    text-align: center;
+    color: white;
+    padding:5px 10px ;
+    font-size: 42px;
+}
+.menu{
+    width: 100%;
+    height: 60px;
+    background-color: white;
+    margin-top: 5px;
+    align-items: center;
+}
+.menu ul{
+    list-style: none;
+    width: 100%;
+}
+.menu ul li{
+    display: inline-block;
+    padding-top: 10px;
+}
+.menu ul li a{
+    text-decoration: none;
+    padding: 10px;
+    font-size: 15px;
+    padding-left: 90px;
+    padding-right: 90px;
+
+}
+.menu ul li a:hover{
+  
+    background-color:rgb(226, 74, 74);
+    color: white;
+    
+    border-radius: 6px;
+    -webkit-border-radius: 6px;
+    -moz-border-radius: 6px;
+    -ms-border-radius: 6px;
+    -o-border-radius: 6px;
+}
+.slider{
+    width: 100%;
+    padding: auto;
+
+}
+.slider img{
+    width: 100%;
+    height:550px;
+}
+.product{
+    margin: 10px;
+    text-align: center;
+}
+.content{
+    padding: 10px;
+    background-color:white;
+    display:flex;
+}
+.content .Bar img{
+  width: 100%;
+  height: 200px;
+}
+.content .Bar h1{
+    text-align: center;
+}
+.content .Bar h1:hover{
+    background-color: white;
+    color: brown;
+}
+.content .middle img {
+    width: 100%;
+    height: 200px;
+}
+.content .middle h1:hover{
+    background-color: white;
+    color:brown;
+
+}
+.content .middle h1{
+    text-align: center;
+}
+.content .sidebar img{
+    width: 100%;
+    height: 200px;
+}
+.content .sidebar h1{
+    text-align: center;
+}
+.content .sidebar h1:hover{
+    background-color: white;
+    color: brown;
+}
+.content .four img{
+    width: 100%;
+    height: 200px;
+}
+.content .four h1{
+    text-align: center;
+}
+.content .four h1:hover{
+    background-color: white;
+    color: brown;
+}
+.maintain {
+    margin-top: 10px;
+    background-color:white;
+    display:flex; 
+}
+.maintain .maintain1 {
+    padding-left: 15px;
+}
+.maintain .maintain1:hover{
+    background-color:white;
+    color: rgb(224, 47, 41);
+}
+
+.maintain .maintain2:hover{
+    background-color: white;
+    color: rgb(224, 47, 41);
+}
+.maintain .maintain3 {
+    padding-left: 15px;
+}
+.maintain .maintain3:hover{
+    background-color: white;
+    color: rgb(224, 47, 41);
+}
+.info{
+    background-color:white;
+    min-height: 200px;
+
+}
+.info .about{
+    margin-top: 10px;
+    height: 200px;
+    padding: 10px;
+    width: 50%;
+    float: left;
+}
+.info .ig{
+    width: 50%;
+     height: 200px;
+     padding-bottom: 60px;
+    float: right;
+    
+   
+}
+.why{
+    width: 100%;
+    margin-top: 30px;
+    background-color: white;
+}
+.why h1{
+    text-align: center;
+}
+.why h1:hover{
+    background-color: antiquewhite;
+    text-align: center;
+}
+.whyobb{
+    width: 100%;
+   padding: 5px;
+   text-align: center;
+   background-color: white;
+  min-height: 50px;
+  display: flex;
+}
+.whyobb:hover{
+    background-color: rgb(226, 74, 74);
+}
+.whyobb .why1 img{
+    width: 50%;
+    min-height: 50px;
+}
+.whyobb .why1:hover{
+    background-color:rgb(226, 74, 74) ;
+}
+.whyobb .why1 h3{
+    margin-top: 15px;
+}
+.whyobb .why1 p{
+    padding: 15px;
+}
+.whyobb .why2 img{
+    width: 80%;
+    min-height: 50px;
+}
+.whyobb .why2 h3{
+    margin-top: 15px;
+}
+.whyobb .why2 p{
+    padding: 15px;
+}
+.whyobb .why3 h3{
+    margin-top: 15px;
+}
+.whyobb .why3 img{
+    width: 50%;
+    min-height: 50px;
+}
+.whyobb .why3 p{
+    padding: 15px;
+}
+.sale{
+    margin-top: 50px;
+   background-color: white;
+    min-height: 200px;
+    margin-bottom: 10px;
+}
+.sale .saleface{
+    width: 50%;
+    min-height: 200px;
+    margin: 20px;
+    float: left;
+}
+.sale .saleimg img{
+    width: 40%;
+    height:150 px;
+    padding-right: 20px;
+    float: right;
+}
+.sale .saleface h2{
+    text-align: center;
+}
+.sale .saleface .saleface1box{
+    margin-top: 15px;
+    background-color: white;
+    min-height: 100px;
+}
+.sale .saleface .saleface1box1{
+    width: 50%;
+    text-align: center;
+    float: left;
+}
+.sale .saleface .saleface1box2{
+    width: 50%;
+     text-align: center;
+    float: right;
+}
+.sale .saleface .saleface2box{
+    background-color: white;
+    margin-top: 15px;
+    min-height: 100px;
+}
+.sale .saleface .saleface2box1{
+    width: 50%;
+     text-align: center;
+    float: left;
+}
+.sale .saleface .saleface2box2{
+    width: 50%;
+     text-align: center;
+    padding-left: 10px;
+    float: right;
+}
